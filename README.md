@@ -1,4 +1,4 @@
-# Shaunak Blackburn
+# Shauna K Blackburn
 
 Data operations engineer and full-stack product builder. I turn messy, rule-heavy operational work into pipelines and web apps that other people can actually run.
 
