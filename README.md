@@ -2,11 +2,22 @@
 
 Data operations engineer and full-stack product builder. I turn messy, rule-heavy operational work into pipelines and web apps that other people can actually run.
 
+[Explore my portfolio: code, screenshots, and project write-ups](https://github.com/skblackburn/portfolio)
+
 Most of my day job is automotive consumer research: survey data operations, VIN enrichment, open-end coding, and QA pipelines that have to be right the first time. On my own time I ship production web apps — Next.js, TypeScript, Supabase, Postgres.
 
 - **Location:** San Diego, CA (open to remote)
 - **Currently:** Data & automation work at an automotive consumer-research firm
 - **Open to:** Data engineering, analytics engineering, research/survey data operations, full-stack product roles
+
+## Start here
+
+- [Portfolio overview](https://github.com/skblackburn/portfolio) — selected Python, Excel, design, and web-app work.
+- [Universal Vehicle Data Processor](https://github.com/skblackburn/portfolio/tree/main/python/Universal%20Vehicle%20Data%20Processor) — public Python source, configuration examples, and setup limitations.
+- [Processing-tool screenshots](https://github.com/skblackburn/portfolio/tree/main/screenshots) — interface and output examples.
+- [EchoMe repository](https://github.com/skblackburn/echome) — family legacy project.
+
+Public materials vary by project. The portfolio distinguishes source-code examples from documentation-only entries; private applications are described below without implying unrestricted public demo access.
 
 ---
 
@@ -24,6 +35,10 @@ A production Python pipeline that takes raw multi-source vehicle buyer files and
 Reached 99.87%+ coding accuracy across a production batch set. Separated batch processing, deduplication, and final formatting into independent stages so a formatting failure never looks like a pipeline failure.
 
 **Python · pandas · NHTSA vPIC API · Tkinter GUIs · YAML-driven config**
+
+[Related public processor example and setup notes](https://github.com/skblackburn/portfolio/tree/main/python/Universal%20Vehicle%20Data%20Processor) · [Screenshots](https://github.com/skblackburn/portfolio/tree/main/screenshots)
+
+The public processor example is a related artifact, not a complete publication of every production pipeline component.
 
 ### SPSS derived-field reconstruction
 Rebuilt a recurring SPSS augmentation step so it can run without an SPSS license: read `.sav` files with `pyreadstat`, recover the real mapping rules by cross-tabbing source against published output across two survey waves, and encode confirmed transformations in a declarative YAML spec that round-trips while preserving column order, value labels, and SPSS metadata.
@@ -51,6 +66,8 @@ A TypeScript web app for preserving family memories, live at `app.echome.family`
 - Navigation redesigned before visual polish: predictable back behavior down the Dashboard → Folder → memory tree
 
 **TypeScript · Drizzle ORM · Supabase/Postgres · Railway · Cloudflare R2 · Whisper**
+
+[EchoMe repository](https://github.com/skblackburn/echome)
 
 ### Recipe Vault — private family recipe app
 A Next.js/Supabase/Vercel app for a real family recipe collection of 200+ recipes, with a household privacy model built on Postgres row-level security and magic-link auth.
@@ -81,6 +98,12 @@ Delivered a standalone Next.js site with a CMS-backed content layer, deployed on
 - Pipeline stages stay separable so failures stay diagnosable.
 - Navigation and predictability before visual polish.
 - Rules belong in declarative config that a human can audit, not buried in code.
+
+### AI-assisted development
+
+I use AI to help translate workflow designs into code. My contribution includes defining business rules, inputs and outputs, designing system behavior, reviewing results, investigating exceptions, and refining tools around real operational needs.
+
+[Read more about my approach to building Python tools](https://github.com/skblackburn/portfolio/blob/main/python/README.md).
 
 ## Stack
 
